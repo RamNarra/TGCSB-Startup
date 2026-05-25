@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Startup | Cybersecurity from a Hacker's Perspective",
+  title: "AB Cybersecurity | Cybersecurity from a Hacker's Perspective",
   description: "Securing global systems, mapping digital vectors, and neutralizing vulnerabilities. Expert Red Team simulation, Blue Team defenses, and intelligence products.",
-  keywords: ["cybersecurity", "red team", "blue team", "penetration testing", "threat intelligence", "startup"],
+  keywords: ["cybersecurity", "red team", "blue team", "penetration testing", "threat intelligence", "ab-cybersecurity", "abcs"],
 };
 
 export default function RootLayout({

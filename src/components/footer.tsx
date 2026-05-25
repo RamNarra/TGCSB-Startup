@@ -13,8 +13,8 @@ export default function Footer() {
           <div className="md:col-span-1 space-y-4">
             <Link href="/" className="flex items-center space-x-2 group">
               <Shield className="h-6 w-6 text-[#11ff3b] filter drop-shadow-[0_0_6px_rgba(17,255,59,0.4)]" />
-              <span className="font-mono text-base font-bold tracking-wider text-white">
-                STARTUP<span className="text-[#11ff3b]">.</span>
+              <span className="font-mono text-sm font-bold tracking-wider text-white">
+                AB CYBERSECURITY<span className="text-[#11ff3b]">.</span>
               </span>
             </Link>
             <p className="text-xs text-zinc-500 font-mono leading-relaxed">

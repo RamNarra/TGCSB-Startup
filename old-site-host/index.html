@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Original Website Mockup</title>
+  <!-- Load Bootstrap CSS as referenced by the original templates -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Styling from top-nav.component.css */
+    img.nav-icon {
+      width: 50px;
+      height: 50px;
+    }
+    .top-nav {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100%;
+      background-color: #333;
+      color: white;
+      padding-top: 8px;
+      height: 60px;
+      z-index: 1000;
+    }
+    .top-nav ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      position: relative;
+    }
+    .top-nav li {
+      flex: 1;
+      text-align: center;
+    }
+    .top-nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 30px;
+    }
+
+    /* General Layout */
+    html, body {
+      width: 100%;
+      background-color: black; 
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .main-content {
+      flex: 1;
+      margin-top: 60px;
+      padding-bottom: 200px; /* Leave space for footer */
+    }
+
+    /* Styling from home.component.css */
+    .home-h1 {
+      font-size: 80px;
+    }
+    .home-p {
+      font-size: 15px;
+    }
+
+    /* Styling from contact.component.css */
+    .heading {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .contact-text {
+      font-size: 1.2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .form-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+    form {
+      background-color: #111;
+      padding: 2rem;
+      border-radius: 8px;
+      max-width: 400px;
+      width: 100%;
+    }
+    label {
+      color: #fff;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      border: none;
+      border-radius: 4px;
+      color: #000;
+    }
+    button.submit-btn {
+      background-color: #1e90ff;
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    /* Styling from footer.component.css */
+    footer {
+      background-color: #333;
+      color: #fff;
+      margin-top: auto;
+      width: 100%;
+    }
+    .row {
+      background-color: #333;
+      color: #fff;
+      margin: 0;
+    }
+    .abc {
+      font-size: 20px;
+      margin-top: 70px;
+      margin-left: 50px;
+      color: rgb(114, 114, 248);
+    }
+    .xyz {
+      font-size: 30px;
+      margin-top: 10px;
+      color: rgb(114, 114, 248);
+    }
+    .def {
+      font-size: 30px;
+      margin-top: 10px;
+      color: rgb(114, 114, 248);
+    }
+    footer img {
+      width: 30px;
+      height: 30px;
+      margin-left: 50px;
+      margin-bottom: 20px;
+    }
+    .footer-col p {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Nav Component Mockup -->
+  <nav class="top-nav">
+    <ul>
+      <li><a href="#" data-route="home"><img src="internet.png" class="nav-icon" alt="internet"> Home</a></li>
+      <li><a href="#" data-route="about">Services</a></li>
+      <li><a href="#" data-route="contact">ContactUs</a></li>
+    </ul>
+  </nav>
+
+  <!-- Views Container -->
+  <div class="main-content">
+    
+    <!-- Home View -->
+    <div id="view-home" class="view-section">
+      <div style="background-color: black; width: 100%; height: 100%; padding-top: 50px; color: #fff; text-align: center;">
+        <div class="container py-4">
+          <h1 class="home-h1">Cybersecurity from a Hacker's Perspective</h1>
+          <p class="home-p">
+            <i>1+ years of expertise in Cybersecurity, Cyber Intelligence &amp; Investigations, securing businesses and governments worldwide.</i>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- About/Services View -->
+    <div id="view-about" class="view-section" style="display: none;">
+      <div style="background-color: black; width: 100%; padding-top: 50px;">
+        <div class="container py-4">
+          <div class="row text-center">
+            <div class="col-md-4 mb-3">
+              <div class="p-3 bg-light border rounded shadow-sm text-dark">
+                <p class="mb-0" style="font-size: 30px;"><b>Blueteam Services</b></p><br>
+                <p style="font-size: 20px; line-height: 1.8;">
+                  Penetration Testing<br>
+                  Attacker Surface Mapping<br>
+                  EndPoint Security<br>
+                  SEPT<br>
+                  Adversary Simulations<br>
+                  Lateral Movement Testing<br>
+                  Social Engineering Attacks
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3">
+              <div class="p-3 bg-light border rounded shadow-sm text-dark">
+                <p class="mb-0" style="font-size: 30px;"><b>Redteam Services</b></p><br>
+                <p style="font-size: 20px; line-height: 1.8;">
+                  Threat Intelligence<br>
+                  Security Awarness Training<br>
+                  Dark Web & Social Montoring<br>
+                  Endpoint & Network Montoring<br>
+                  Malware Analysis & Mitigation<br>
+                  Security Audit & Compiliance<br>
+                  Vunerability Management
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3">
+              <div class="p-3 bg-light border rounded shadow-sm text-dark">
+                <p class="mb-0" style="font-size: 30px;"><b>Products</b></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact View -->
+    <div id="view-contact" class="view-section" style="display: none;">
+      <div class="container mt-5">
+        <p class="heading">Let's Be In Touch</p>
+        <div class="contact-text">
+          Have questions or need assistance? Reach out to our support<br>team for guidance and personalized solutions.
+        </div>
+        <div class="form-wrapper">
+          <form action="https://formsubmit.co/info.abcsservices@gmail.com" method="POST">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" required></textarea><br><br>
+            <button type="submit" class="submit-btn">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer Component Mockup -->
+  <footer>
+    <div class="row w-100 m-0">
+      <div class="col-md-6 footer-col">
+        <h1 class="abc"><u>&copy; AB Cybersecurity Services LLP</u></h1>
+        <img src="social.png" alt="social">
+        <img src="facebook.png" alt="facebook">
+        <img src="instagram.png" alt="instagram">
+      </div>
+      <div class="col-md-3 footer-col py-3">
+        <h1 class="xyz"><u>Product</u></h1>
+        <p>Features</p>
+        <p>Benefits</p>
+        <p>Pricing</p>
+        <p>Testimonials</p>
+      </div>
+      <div class="col-md-3 footer-col py-3">
+        <h1 class="def"><u>Company</u></h1>
+        <p>About</p>
+        <p>FAQ</p>
+        <p>Blog</p>
+        <p><a href="#" data-route="contact" style="color: inherit; text-decoration: underline;">Contact</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script for Client Side Component Routing -->
+  <script>
+    document.querySelectorAll('[data-route]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const route = link.getAttribute('data-route');
+        
+        // Hide all view sections
+        document.querySelectorAll('.view-section').forEach(view => {
+          view.style.display = 'none';
+        });
+        
+        // Show target view section
+        document.getElementById('view-' + route).style.display = 'block';
+        
+        // Scroll to top of viewport
+        window.scrollTo(0, 0);
+      });
+    });
+  </script>
+</body>
+</html>

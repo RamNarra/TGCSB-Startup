@@ -45,11 +45,11 @@ export default function Navbar() {
               </span>
             </div>
             <div className="flex flex-col">
-              <span className="font-mono text-lg font-bold tracking-wider text-white">
-                STARTUP<span className="text-[#11ff3b]">.</span>
+              <span className="font-mono text-sm sm:text-base font-bold tracking-wider text-white">
+                AB CYBERSECURITY<span className="text-[#11ff3b]">.</span>
               </span>
               <span className="text-[9px] font-mono text-zinc-500 uppercase tracking-widest -mt-1">
-                Security Bureau
+                Services Bureau
               </span>
             </div>
           </Link>

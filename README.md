@@ -1,4 +1,4 @@
-# Startup | Cybersecurity from a Hacker's Perspective
+# AB Cybersecurity | Cybersecurity from a Hacker's Perspective
 
 A world-class, premium cybersecurity brand landing page and product dashboard, built with Next.js, React, Tailwind CSS v4, and Framer Motion. 
 
@@ -9,7 +9,7 @@ GitHub Repository: [https://github.com/RamNarra/TGCSB-Startup](https://github.co
 
 ## 🛡️ Project Overview
 
-**Startup** represents a paradigm shift in defensive infrastructure auditing. By approaching enterprise security **from a hacker's perspective**, the bureau exposes lateral vulnerability pivots, scans external attack surfaces, and simulates advanced persistent threat (APT) attacks before actual malicious actors do.
+**AB Cybersecurity** represents a paradigm shift in defensive infrastructure auditing. By approaching enterprise security **from a hacker's perspective**, the bureau exposes lateral vulnerability pivots, scans external attack surfaces, and simulates advanced persistent threat (APT) attacks before actual malicious actors do.
 
 This repository features the completely redesigned, high-performance, dark-mode first web application that replaces a legacy static framework with a high-fidelity cinematic interface.
 
