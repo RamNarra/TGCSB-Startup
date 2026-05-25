@@ -54,7 +54,7 @@ export default function ContactPage() {
           >
             {/* Formsubmit custom configs */}
             <input type="hidden" name="_captcha" value="false" />
-            <input type="hidden" name="_next" value="https://tgcsb-startup.vercel.app" />
+            <input type="hidden" name="_next" value="/" />
             
             <div className="flex items-center gap-2 border-b border-zinc-800 pb-3 mb-2 text-zinc-400 uppercase tracking-widest text-[10px] font-bold">
               <Terminal className="h-4 w-4 text-[#11ff3b]" />

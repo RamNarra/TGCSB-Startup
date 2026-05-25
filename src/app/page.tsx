@@ -94,7 +94,7 @@ export default function HomePage() {
                   <div className="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></div>
                   <div className="w-2.5 h-2.5 rounded-full bg-green-500/80"></div>
                 </div>
-                <span className="text-[10px] text-zinc-600">tgcsb-console.sh</span>
+                <span className="text-[10px] text-zinc-600">startup-console.sh</span>
               </div>
               <div className="space-y-1">
                 <p className="text-[#11ff3b]">$ ./probe_perimeter.sh --target global</p>

@@ -14,7 +14,7 @@ export default function Footer() {
             <Link href="/" className="flex items-center space-x-2 group">
               <Shield className="h-6 w-6 text-[#11ff3b] filter drop-shadow-[0_0_6px_rgba(17,255,59,0.4)]" />
               <span className="font-mono text-base font-bold tracking-wider text-white">
-                TGCSB<span className="text-[#11ff3b]">.</span>
+                STARTUP<span className="text-[#11ff3b]">.</span>
               </span>
             </Link>
             <p className="text-xs text-zinc-500 font-mono leading-relaxed">

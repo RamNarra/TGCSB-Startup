@@ -46,7 +46,7 @@ export default function Navbar() {
             </div>
             <div className="flex flex-col">
               <span className="font-mono text-lg font-bold tracking-wider text-white">
-                TGCSB<span className="text-[#11ff3b]">.</span>
+                STARTUP<span className="text-[#11ff3b]">.</span>
               </span>
               <span className="text-[9px] font-mono text-zinc-500 uppercase tracking-widest -mt-1">
                 Security Bureau
